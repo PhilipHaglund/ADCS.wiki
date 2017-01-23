@@ -32,6 +32,7 @@ Installation
  ![Install-ADCSSubordinateCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/6_PKI.png)
 
  4. Each next setup provides a prompt that encourages a manual routine / process.
+ 
  4.1. Create an Internal DNS-Zone and/or an A-record pointed to the Enterprise Subordinate CA server.
  *It's highly recommended to create an external publishing for the $DomainURL so the CDP is reachable from the outside.*
  ![Create a DNZ-Zone](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/7_PKI.png)
