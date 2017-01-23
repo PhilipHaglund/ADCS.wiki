@@ -2,6 +2,7 @@ Installation
 -------------
 
  1. Run "Install-ADCSOfflineCA.ps1" on the server dedicated for the Root/Offline CA Role.
+
  ![Install-ADCSOfflineCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/1_PKI.png)
 > - **Company:** Used to populate the and AIA/CRL and CA Common names.
 > - **DomainURL:** Used for CDP and AIA publishing.
@@ -10,9 +11,12 @@ Installation
  ![Install-ADCSOfflineCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/2_PKI.png)
 
  2. Confirm the installation when/if prompted. The installation of the Root/Offline CA Role is now done.
+
  ![Root CA Installation fininshed](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/3_PKI.png)
 
- 3. Run "Install-ADCSSubordinateCA.ps1" on the server dedicated for the Enterprise/Subordinate CA Role. ![Install-ADCSSubordinateCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/4_PKI.png)
+ 3. Run "Install-ADCSSubordinateCA.ps1" on the server dedicated for the Enterprise/Subordinate CA Role. 
+
+![Install-ADCSSubordinateCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/4_PKI.png)
 > - **Company:** Used to populate the and AIA/CRL and CA Common names.
 > - **DomainURL:** Used for CDP and AIA publishing.
 > - **SMTPServer:** Mail server used to send the PKI maintenance/job reminder.
@@ -38,7 +42,6 @@ Installation
  ![Issue Subordinate CA](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/8_PKI.png)
 
  Example Submit request:
- 
  ![Example Sign/Issue](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/9_PKI.png)
  
  ![Example Sign/Issue](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/10_PKI.png)
