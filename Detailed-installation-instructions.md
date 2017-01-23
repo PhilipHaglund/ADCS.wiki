@@ -155,12 +155,12 @@ Installation
  
  ![Remove Copied files](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/44_PKI.png)
 
- Physical paths for AIA and CDP locations.
+ Verify the physical paths for AIA and CDP locations.
  
  ![AIA](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/45_PKI.png)
  
  ![CDP](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/46_PKI.png)
 
- Physical paths for the created PowerShell-scripts used in Scheduled Tasks Actions.
+ Verify the physical paths for the created PowerShell-scripts used in Scheduled Tasks Actions.
  
  ![Backup Scripts](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/47_PKI.png)
