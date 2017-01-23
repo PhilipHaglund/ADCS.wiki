@@ -16,7 +16,7 @@ Installation
 
  3. Run "Install-ADCSSubordinateCA.ps1" on the server dedicated for the Enterprise/Subordinate CA Role. 
 
-![Install-ADCSSubordinateCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/4_PKI.png)
+ ![Install-ADCSSubordinateCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/4_PKI.png)
 > - **Company:** Used to populate the and AIA/CRL and CA Common names.
 > - **DomainURL:** Used for CDP and AIA publishing.
 > - **SMTPServer:** Mail server used to send the PKI maintenance/job reminder.
@@ -162,4 +162,4 @@ Installation
 
  Physical paths for the created PowerShell-scripts used in Scheduled Tasks Actions.
  
-![Backup Scripts](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/47_PKI.png)
+ ![Backup Scripts](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/47_PKI.png)
