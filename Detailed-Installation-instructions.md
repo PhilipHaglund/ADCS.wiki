@@ -1,4 +1,5 @@
  1. Run "Install-ADCSOfflineCA.ps1" on the server dedicated for the Root/Offline CA Role.
+
  ![Install-ADCSOfflineCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/1_PKI.png)
 > - **Company:** Used to populate the and AIA/CRL and CA Common names.
 > - **DomainURL:** Used for CDP and AIA publishing.
@@ -6,9 +7,11 @@
 
 
  2. Confirm the installation when/if prompted. The installation of the Root/Offline CA Role is now done.
+
  ![Root CA Installation fininshed](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/3_PKI.png)
 
  3. Run "Install-ADCSSubordinateCA.ps1" on the server dedicated for the Enterprise/Subordinate CA Role. ![Install-ADCSSubordinateCA.ps1](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/4_PKI.png)
+
 > - **SMTPServer:** Mail server used to send the PKI maintenance/job reminder.
 > - **ToAddress:** Recipient address for the PKI maintenance/job reminder.
 > - **FromAddress:** Sender address for the PKI maintenance/job reminder.
@@ -20,18 +23,22 @@
  4. Each next setup provides a prompt that encourages a manual routine / process.
  4.1. Create an Internal DNS-Zone and/or an A-record pointed to the Enterprise Subordinate CA server.
  *It's highly recommended to create an external publishing for the $DomainURL so the CDP is reachable from the outside.*
+
  ![Create a DNZ-Zone](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/7_PKI.png)
 
 
  4.2 Sign/Issue the Enterprise/Subordinate CA Certificate on the Root/Offline CA server.
  *It's recommended to not have a network connection on the Root/Offline CA Server when running in production. *
+
  ![Issue Subordinate CA](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/8_PKI.png)
 
  Example Submit request:
+
  ![Example Sign/Issue](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/9_PKI.png)
 
 
  4.3 Publish a new CRL on the Root/Offline CA server.
+
  ![enter image description here](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/16_PKI.png)
 
  Example: 
@@ -39,10 +46,12 @@
 
 
  4.4. Rename the Root/Offline CA Certificate to match the AIA location.
+
  ![Rename Root CA certificate](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/18_PKI.png)
 
 
- 4.5. Copy the CRL and CRT files from the Root/Offline CA server to the Enterprise/Subordinate server.  
+ 4.5. Copy the CRL and CRT files from the Root/Offline CA server to the Enterprise/Subordinate server.
+
  ![Copy CRL and CRT files](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/21_PKI.png)
 
 
@@ -51,18 +60,22 @@
  ![Example Copy](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/22_PKI.png)
 
 
- 4.6. Unzip / Move the copied CRL and CRT files (*Step 4.5*) to the correct paths on the Enterprise/Subordinate CA Server. 
+ 4.6. Unzip / Move the copied CRL and CRT files (*Step 4.5*) to the correct paths on the Enterprise/Subordinate CA Server.
+
  ![Move CRL and CRT files](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/23_PKI.png)
 
 
  4.7 Automatically trying to add the Root/Offline CA certificate to the Active Directory Configuration.
+
  ![Add Root CA to Active Directory](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/27_PKI.png)
 
  View in adsiedit.msc after Step 7 (*4.6)*.
+
  ![AD ConfigNC](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/28_PKI.png)
 
 
  4.8. Install the Enterprise/Subordinate Certificate.
+
  ![Install Subordinate Certificate](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/29_PKI.png)
 
  Example:
@@ -78,4 +91,5 @@
 
 
  Installation is now done.
+
  ![Installation finished](https://raw.githubusercontent.com/PhilipHaglund/ADCS/master/images/39_PKI.png)
